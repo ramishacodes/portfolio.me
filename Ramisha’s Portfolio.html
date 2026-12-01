@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ramisha Binte Royes – Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { fontFamily: {
+        display: ['"Bricolage Grotesque"', 'Georgia', 'sans-serif'],
+        body: ['"Source Sans 3"', 'system-ui', 'sans-serif']
+      } } }
+    }
+  </script>
+  <style>
+    :root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body class="font-body bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-200 antialiased">
+
+  <!-- NAVIGATION -->
+  <header class="max-w-4xl mx-auto px-6 py-6 flex items-center justify-between">
+    <a href="#top" class="font-display font-bold text-lg">Ramisha</a>
+    <nav class="flex gap-5 text-sm font-semibold">
+      <a class="hover:text-blue-600 dark:hover:text-yellow-300" href="#about">About</a>
+      <a class="hover:text-blue-600 dark:hover:text-yellow-300" href="#skills">Skills</a>
+      <a class="hover:text-blue-600 dark:hover:text-yellow-300" href="#projects">Projects</a>
+      <a class="hover:text-blue-600 dark:hover:text-yellow-300" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top" class="max-w-4xl mx-auto px-6">
+
+    <!-- HERO -->
+    <section class="pt-14 pb-20">
+      <h1 class="font-display font-extrabold text-5xl sm:text-7xl leading-[1.05] tracking-tight">
+        Ramisha Binte Royes
+      </h1>
+      <p class="mt-6 max-w-xl text-xl text-slate-600 dark:text-slate-300">
+        I’m a student learning to build things with Word, Excel, PowerPoint, Python and now the web.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-3 rounded-lg focus:outline-none focus-visible:ring-4 focus-visible:ring-yellow-300">See my projects</a>
+        <a href="#contact" class="border-2 border-slate-800 dark:border-slate-200 font-semibold px-5 py-3 rounded-lg hover:bg-yellow-200 hover:text-slate-900 focus:outline-none focus-visible:ring-4 focus-visible:ring-yellow-300">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-14 border-t border-slate-200 dark:border-slate-700">
+      <h2 class="font-display font-bold text-3xl">About me</h2>
+      <div class="mt-4 max-w-2xl space-y-4 text-lg leading-relaxed">
+        <p>I’m a beginner and proud of it. In three months I’ve learned the basics of MS Word, Excel and PowerPoint, and I also know basic Python.</p>
+        <p>Right now I’m learning HTML and Tailwind CSS. This page is my first website.</p>
+        <!-- EDIT THIS: add your school, your interests, and what you want to learn next. -->
+      </div>
+    </section>
+
+    <!-- SKILLS (styled like a spreadsheet) -->
+    <section id="skills" class="py-14 border-t border-slate-200 dark:border-slate-700">
+      <h2 class="font-display font-bold text-3xl">Skills</h2>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">Laid out like a spreadsheet, since that’s where I started.</p>
+
+      <div class="mt-6 overflow-x-auto rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800">
+        <table class="w-full text-left min-w-[32rem]">
+          <thead class="bg-emerald-700 text-white">
+            <tr>
+              <th class="px-4 py-3 font-semibold border-r border-emerald-600">Tool</th>
+              <th class="px-4 py-3 font-semibold border-r border-emerald-600">What I use it for</th>
+              <th class="px-4 py-3 font-semibold">Level</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+            <tr>
+              <td class="px-4 py-3 font-semibold border-r border-slate-200 dark:border-slate-700">MS Word</td>
+              <td class="px-4 py-3 border-r border-slate-200 dark:border-slate-700">Documents and assignments</td>
+              <td class="px-4 py-3">Beginner</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-semibold border-r border-slate-200 dark:border-slate-700">MS Excel</td>
+              <td class="px-4 py-3 border-r border-slate-200 dark:border-slate-700">Tables and calculations</td>
+              <td class="px-4 py-3">Beginner</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-semibold border-r border-slate-200 dark:border-slate-700">MS PowerPoint</td>
+              <td class="px-4 py-3 border-r border-slate-200 dark:border-slate-700">Slides and presentations</td>
+              <td class="px-4 py-3">Beginner</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-semibold border-r border-slate-200 dark:border-slate-700">Python</td>
+              <td class="px-4 py-3 border-r border-slate-200 dark:border-slate-700">Small programs</td>
+              <td class="px-4 py-3">Basic</td>
+            </tr>
+            <tr class="bg-yellow-100 dark:bg-yellow-900/30">
+              <td class="px-4 py-3 font-semibold border-r border-slate-200 dark:border-slate-700">HTML + Tailwind CSS</td>
+              <td class="px-4 py-3 border-r border-slate-200 dark:border-slate-700">Building this website</td>
+              <td class="px-4 py-3 font-semibold">Learning now</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-14 border-t border-slate-200 dark:border-slate-700">
+      <h2 class="font-display font-bold text-3xl">Projects</h2>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">Replace these with your own work as you finish it.</p>
+
+      <div class="mt-6 grid gap-5 sm:grid-cols-3">
+        <!-- EDIT THIS: change the title and text of each project. -->
+        <article class="rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 p-5">
+          <h3 class="font-display font-bold text-xl">This website</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">My first site, built with HTML and Tailwind CSS.</p>
+        </article>
+        <article class="rounded-lg border-2 border-dashed border-slate-300 dark:border-slate-600 p-5">
+          <h3 class="font-display font-bold text-xl">Project two</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Add an Excel, PowerPoint or Python project here.</p>
+        </article>
+        <article class="rounded-lg border-2 border-dashed border-slate-300 dark:border-slate-600 p-5">
+          <h3 class="font-display font-bold text-xl">Project three</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Add another project here.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-14 border-t border-slate-200 dark:border-slate-700">
+      <h2 class="font-display font-bold text-3xl">Contact</h2>
+      <p class="mt-3 text-lg">Want to say hello? Send me an email.</p>
+      <!-- EDIT THIS: put your real email address in both places below. -->
+      <a href="mailto:your-email@example.com" class="inline-block mt-5 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-3 rounded-lg focus:outline-none focus-visible:ring-4 focus-visible:ring-yellow-300">your-email@example.com</a>
+    </section>
+  </main>
+
+  <footer class="max-w-4xl mx-auto px-6 py-10 text-sm text-slate-500 dark:text-slate-400">
+    © 2026 Ramisha Binte Royes
+  </footer>
+
+</body>
+</html>
